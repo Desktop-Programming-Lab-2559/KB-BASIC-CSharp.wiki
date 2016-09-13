@@ -37,7 +37,7 @@
 |-
 |ชนิด  || ขนาด (บิต) ||ขอบเขตการเก็บข้อมูล
 |-
-|bool  || 8 ||true และ false
+| bool  || 8 ||true และ false
 |} 
 
 ==ชนิดข้อมูลตัวเลข (Integer Types)==
@@ -123,16 +123,36 @@
 
 ==Enumeration==
 Enumerations เป็นวิธีการหนึ่ง ในการใช้ค่าคงที่ได้อย่างมีประสิทธิภาพ โดยการตั้งชื่อเรียกให้กับกลุ่มของค่าคงที่อย่างเป็นระบบ (เรียกว่า enumerator list) 
+<source lang="csharp">
+    class Program
+    {
+        enum Days { Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday };
+        static void Main(string[] args)
+        {
+            int x = (int)Days.Sunday;
+            int y = (int)Days.Friday;
+            Console.WriteLine("Sunday = {0}", x);
+            Console.WriteLine("Friday = {0}", y);
 
+        }
+    }
+</source>
+ 
+==สมการ (Expression)==
+สมการ หรือ Expression ในภาษา C# คือประโยคที่ใช้ประเมินค่า evaluate ของสมการต่างๆ โดยการกระทำผ่านเครื่องหมาย และจบด้วยเครื่องหมาย semicolon เช่น
 
+<source lang="csharp">
+   myVariable = 30;
+</source>
 
+ด้านซ้ายของเครื่องหมาย = เรียกว่า lvalue และด้านขวาของเครื่องหมาย = เรียกว่า rvalue โดย lvalue จะต้องมีสถานะเป็นตัวแปรที่สามารถเก็บข้อมูลได้ ในภาษา C# เราสามารถกำหนดค่าตัวแปรได้เป็นจำนวนมากผ่าน expression เช่น
 
+<source lang="csharp">
+    a = b = c = d = e = 30;
+</source>
 
-
-
-
-
-
+==คำสั่ง (Statement)==
+ในภาษา C# เราเรียกคำสั่งที่ทำงานได้โดยสมบูรณ์ว่า statement ซึ่งอาจเป็นประโยคกำหนดค่าหรือประโยคที่เรียกใช้ฟังก์ชันต่างๆ ก็ได้ โดยคำสั่งจะถูกเรียกทำงานตามลำดับจากบนลงล่าง ตามที่เราเขียนลงไปใน source code  
 
 
 
