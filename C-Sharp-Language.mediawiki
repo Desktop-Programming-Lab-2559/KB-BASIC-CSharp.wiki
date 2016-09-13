@@ -112,5 +112,46 @@ Contextual keywords จัดเป็น identifiers แต่มีการ�
 
 
 
+{| class="wikitable"
+|-
+|add
+|ascending	
+|async	
+|await	
+|by	
+|descending	
+|dynamic 
+|-
+|equals	
+|from 	
+|get 	
+|global 	
+|group 	
+|in 	
+|into
+|-
+|join 	
+|let 	
+|on 	
+|orderby 	
+|partial 	
+|remove 	
+|select
+|-
+|set 	
+|value 	
+|var	
+|where	
+|yield		
+|
+|
+|}
 
+==อักษรว่าง (Whitespace)==
+อักษรว่างในโปรแกรมคืออักษรที่มองไม่เห็นเป็นรูปแบบของตัวอักษร (เป็นช่องว่าง) อักษรว่างในโปรแกรมจะถูกมองข้ามโดยคอมไพลเลอร์ โดยประกอบด้วยอักษรต่อไปนี้ 
+*'''Space''' 
+* '''Tab'''
+* '''New line'''
+* '''Carriage return'''
+ในภาษา C# นั้น เรามีอิสระที่จะจัดวางอักษรต่างๆ ไว้ที่ตำแหน่งใดก็ได้ โดยคอมไพเลอร์จะพิจารณาการจบบรรทัดด้วยเครื่องหมาย ; และขอบเขตของบล็อกด้วยเครื่องหมายวงเล็บปีกกา { และ }
 
