@@ -6,10 +6,10 @@
 ===คำสั่ง if===
 คำสั่ง if เป็นคำสั่งที่นำเงื่อนไขมาใช้ในการตัดสินใจเพื่อเปลี่ยนทิศทางการทำงานของโปรแกรม โดยมีรูปแบบดังต่อไปนี้
 
-
+* Flowchart
 <img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p2.png">
 
-====รูปแบบของคำสั่ง if====
+* รูปแบบของคำสั่ง if
 
 <source lang="csharp">  
 if(condition)
@@ -17,3 +17,27 @@ if(condition)
     statements;
 }
 </source>
+
+==คำสั่ง if…else==
+
+* Flowchart ของ if…else
+
+<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p3.png">
+
+* รูปแบบคำสั่ง
+
+<source lang="csharp">  
+if(condition)
+{
+    statements;
+}
+else
+{
+    statements;
+}
+</source>
+
+
+
+
+
