@@ -5,43 +5,46 @@
 การเปลี่ยนทิศทางแบบมีเงื่อนไขใน C# มีลักษณะคล้ายกับในภาษา C, C++ ประกอบด้วยคำสั่ง if, else และ switch ทั้งนี้ เงื่อนไขที่นำมาตัดสินใจจะต้องมีชนิดเป็น boolean เท่านั้น คำสั่งการเปลี่ยนทิศทางของโปรแกรม จะมีทางเข้าและทางออกเพียงทางเดียว ยกเว้นเสียแต่มีการนำคำสั่งเปลี่ยนทิศทางแบบไม่มีเงื่อนไข เช่น goto และ throw มาไว้ภายใน
 ===คำสั่ง if===
 คำสั่ง if เป็นคำสั่งที่นำเงื่อนไขมาใช้ในการตัดสินใจเพื่อเปลี่ยนทิศทางการทำงานของโปรแกรม โดยมีรูปแบบดังต่อไปนี้
+<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p2.png">
 
-{| class = "wikitable"  
-|<source lang="csharp" >
-    if(condition)
-    {
-	    statements;
-    }
+<source lang="csharp">
+if(condition)
+{
+    statements;
+}
 </source>
-|<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p2.png">
-|}
 
 ==คำสั่ง if…else==
 รูปแบบคำสั่งและ Flowchart ของ if…else
 
-{| class = "wikitable"  
-|<source lang="csharp">
+<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p3.png">
+
+<source lang="c-sharp" >
+
+if(condition)
+{
+    statements;
     if(condition)
     {
         statements;
-        if(condition)
-        {
-            statements;
-        }
     }
+}
 </source>
 
-|<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p3.png">
-|}
 
 
 ==คำสั่ง if ซ้อนกัน (nested if)==
-{| class = "wikitable"  
-|<source lang="csharp" >
-
-</source>
-|<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p3.png">
-|}
+ 
+    if (condition)
+    {
+        statements;
+    }
+    else if (condition)
+    {
+        statements;
+    }
+    ...
+ 
 
 
 
