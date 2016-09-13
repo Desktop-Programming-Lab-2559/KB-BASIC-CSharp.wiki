@@ -26,18 +26,3 @@ if(condition)
 
 * รูปแบบคำสั่ง
 
-<source lang="csharp">  
-if(condition)
-{
-    statements;
-}
-else
-{
-    statements;
-}
-</source>
-
-
-
-
-
