@@ -13,6 +13,6 @@
 	    statements;
     }
 </source>
-| [[File:https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p2.png|caption]]
+| [[File:p2.png|caption]]
 |}
 
