@@ -155,3 +155,35 @@ Contextual keywords จัดเป็น identifiers แต่มีการ�
 * '''Carriage return'''
 ในภาษา C# นั้น เรามีอิสระที่จะจัดวางอักษรต่างๆ ไว้ที่ตำแหน่งใดก็ได้ โดยคอมไพเลอร์จะพิจารณาการจบบรรทัดด้วยเครื่องหมาย ; และขอบเขตของบล็อกด้วยเครื่องหมายวงเล็บปีกกา { และ }
 
+<source lang="csharp">
+    // แบบกระชับ
+    Main(){Console.WriteLine("Hi, there!");}
+
+    // แบบที่อ่านง่ายกว่า
+    Main() 
+    { 
+    Console.WriteLine("Hi, there!"); 
+    } 
+</source>
+
+==Statements==
+Statements .ในภาษา C# จะคล้ายกับในภาษา C และ C++ มีหน้าที่บอกให้โปรแกรมทำงานตามลำดับที่ได้เขียนไว้ตามลำดั โดย statements ต้องจบด้วยเครื่องหมาย semicolon 
+
+<source lang="csharp">
+    int var1 = 5; 
+    System.Console.WriteLine("The value of var1 is {0}", var1); 
+</source>
+
+==Block==
+บล็อกอาจจะว่างเปล่าหรือประกอบด้วย statements ตั้งแต่หนึ่ง statement ขึ้นไป โดยขอบเขตของบล็อกเป็นเครื่องหมายวงเล็บปีกกา 
+
+<source lang="csharp">
+{ 
+    int var1 = 5; 
+    System.Console.WriteLine("The value of var1 is {0}", var1); 
+}
+</source>
+
+
+
+
