@@ -18,7 +18,7 @@ if(condition)
     statements;
 }
 ```
-##คำสั่ง if…else
+###คำสั่ง if…else
 
 * Flowchart ของ if…else
 
@@ -37,7 +37,7 @@ else
 }
 ```
 
-## คำสั่ง if ซ้อนกัน (nested if)
+### คำสั่ง if ซ้อนกัน (nested if)
 
 * Flowchart ของ nested if
 
@@ -55,7 +55,7 @@ else
     }
 ```
 
-## คำสั่ง if…else…if
+### คำสั่ง if…else…if
 
 * Flowchart ของ if…else…if
 
@@ -73,5 +73,50 @@ else
     }
     ...
 
+    else 
+    {
+        statements;
+    }
+
 ```
+### คำสั่ง Switch
+* Flowchart ของ if…else…if
+
+<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p6.png">
+
+* รูปแบบคำสั่ง
+``` cs
+    switch (variable)
+    {
+        case constant_1:
+            statements;
+            break;
+        case constant_2:
+            statements;
+            break;
+        ...
+        case constant_n:
+            break;
+        default:
+            statements;
+            break;
+    }
+
+```
+
+ในภาษา C# เราสามารถใช้ค่าคงที่ที่เป็น string ก็ได้ เช่น
+
+``` cs
+    switch (day)
+    {
+        case "Sunday":
+            statements;
+            break;
+        ...
+        default:
+            statements;
+            break;
+    }
+``` 
+
 
