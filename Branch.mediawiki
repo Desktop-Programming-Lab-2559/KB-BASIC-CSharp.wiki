@@ -7,44 +7,6 @@
 คำสั่ง if เป็นคำสั่งที่นำเงื่อนไขมาใช้ในการตัดสินใจเพื่อเปลี่ยนทิศทางการทำงานของโปรแกรม โดยมีรูปแบบดังต่อไปนี้
 <img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p2.png">
 
-<source lang="csharp">
-if(condition)
-{
-    statements;
-}
-</source>
-
-==คำสั่ง if…else==
-รูปแบบคำสั่งและ Flowchart ของ if…else
-
-<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p3.png">
-
-<source lang="c-sharp" >
-
-if(condition)
-{
-    statements;
-    if(condition)
-    {
-        statements;
-    }
-}
-</source>
-
-
-
-==คำสั่ง if ซ้อนกัน (nested if)==
- 
-    if (condition)
-    {
-        statements;
-    }
-    else if (condition)
-    {
-        statements;
-    }
-    ...
  
 
-
-
+ 
