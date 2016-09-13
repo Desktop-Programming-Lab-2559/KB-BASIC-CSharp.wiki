@@ -14,7 +14,34 @@
     }
 </source>
 |<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p2.png">
-
 |}
+
+==คำสั่ง if…else==
+รูปแบบคำสั่งและ Flowchart ของ if…else
+
+{| class = "wikitable"  
+|<source lang="csharp">
+    if(condition)
+    {
+        statements;
+        if(condition)
+        {
+            statements;
+        }
+    }
+</source>
+
+|<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p3.png">
+|}
+
+
+==คำสั่ง if ซ้อนกัน (nested if)==
+{| class = "wikitable"  
+|<source lang="csharp" >
+
+</source>
+|<img src="https://github.com/Desktop-Programming-Lab-2559/BASIC-CSharp/blob/master/imgs/p3.png">
+|}
+
 
 
