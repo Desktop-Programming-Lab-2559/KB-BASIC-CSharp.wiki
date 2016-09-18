@@ -20,20 +20,21 @@ Identifier จะมีลักษณะที่เรียกว่า case 
 |<a href="https://msdn.microsoft.com/en-us/library/adbctzc4.aspx">break</a>
 |<a href="https://msdn.microsoft.com/en-us/library/5bdb6693.aspx">byte</a>
 |<a href="https://msdn.microsoft.com/en-us/library/06tc147t.aspx">case</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/0yd65esw.aspx">catch</a>
 |<a href="https://msdn.microsoft.com/en-us/library/x9h8tsay.aspx">char</a>
-|-
 |<a href="https://msdn.microsoft.com/en-us/library/74b4xzyw.aspx">checked</a>
 |<a href="https://msdn.microsoft.com/en-us/library/0b0thckt.aspx">class</a>
 |<a href="https://msdn.microsoft.com/en-us/library/e6w8fe1b.aspx">const</a>
 |<a href="https://msdn.microsoft.com/en-us/library/923ahwt1.aspx">continue</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/364x0z75.aspx">decimal</a>
 |<a href="https://msdn.microsoft.com/en-us/library/25tdedf5.aspx">default</a>
 |<a href="https://msdn.microsoft.com/en-us/library/900fyy8e.aspx">delegate</a>
 |<a href="https://msdn.microsoft.com/en-us/library/370s1zax.aspx">do</a>
-|-
 |<a href="https://msdn.microsoft.com/en-us/library/678hzkk9.aspx">double</a>
 |<a href="https://msdn.microsoft.com/en-us/library/5011f09h.aspx">else</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/sbbt4032.aspx">enum</a>
 |<a href="https://msdn.microsoft.com/en-us/library/8627sbea.aspx">event</a>
 |<a href="https://msdn.microsoft.com/en-us/library/xhbhezf4.aspx">explicit</a>
@@ -47,20 +48,21 @@ Identifier จะมีลักษณะที่เรียกว่า case 
 |<a href="https://msdn.microsoft.com/en-us/library/ttw7t8t6.aspx">foreach</a>
 |<a href="https://msdn.microsoft.com/en-us/library/13940fs2.aspx">goto</a>
 |<a href="https://msdn.microsoft.com/en-us/library/5011f09h.aspx">if</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/z5z9kes2.aspx">implicit</a>
 |<a href="https://msdn.microsoft.com/en-us/library/ttw7t8t6.aspx">in</a>
-|-
 |<a href="https://msdn.microsoft.com/en-us/library/dd469484.aspx">in (generic modifier)</a>
 |<a href="https://msdn.microsoft.com/en-us/library/5kzh1b5w.aspx">int</a>
 |<a href="https://msdn.microsoft.com/en-us/library/87d83y5b.aspx">interface</a>
 |<a href="https://msdn.microsoft.com/en-us/library/7c5ka91b.aspx">internal</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/scekt9xw.aspx">is</a>
 |<a href="https://msdn.microsoft.com/en-us/library/c5kehkcz.aspx">lock</a>
 |<a href="https://msdn.microsoft.com/en-us/library/ctetwysk.aspx">long</a>
 |<a href="https://msdn.microsoft.com/en-us/library/z2kcy19k.aspx">namespace</a>
-|-
 |<a href="https://msdn.microsoft.com/en-us/library/51y09td4.aspx">new</a>
 |<a href="https://msdn.microsoft.com/en-us/library/edakx9da.aspx">null</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/9kkx3h3c.aspx">object</a>
 |<a href="https://msdn.microsoft.com/en-us/library/s53ehcz3.aspx">operator</a>
 |<a href="https://msdn.microsoft.com/en-us/library/t3c3bfhx.aspx">out</a>
@@ -74,20 +76,21 @@ Identifier จะมีลักษณะที่เรียกว่า case 
 |<a href="https://msdn.microsoft.com/en-us/library/acdd6hb7.aspx">readonly</a>
 |<a href="https://msdn.microsoft.com/en-us/library/14akc2c7.aspx">ref</a>
 |<a href="https://msdn.microsoft.com/en-us/library/1h3swy84.aspx">return</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/d86he86x.aspx">sbyte</a>
 |<a href="https://msdn.microsoft.com/en-us/library/88c54tsw.aspx">sealed</a>
-|-
 |<a href="https://msdn.microsoft.com/en-us/library/ybs77ex4.aspx">short</a>
 |<a href="https://msdn.microsoft.com/en-us/library/eahchzkf.aspx">sizeof</a>
 |<a href="https://msdn.microsoft.com/en-us/library/cx9s2sy4.aspx">stackalloc</a>
 |<a href="https://msdn.microsoft.com/en-us/library/98f28cdx.aspx">static</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/362314fe.aspx">string</a>
 |<a href="https://msdn.microsoft.com/en-us/library/ah19swz4.aspx">struct</a>
 |<a href="https://msdn.microsoft.com/en-us/library/06tc147t.aspx">switch</a>
 |<a href="https://msdn.microsoft.com/en-us/library/dk1507sz.aspx">this</a>
-|-
 |<a href="https://msdn.microsoft.com/en-us/library/1ah5wsex.aspx">throw</a>
 |<a href="https://msdn.microsoft.com/en-us/library/eahhcxk2.aspx">true</a>
+|-
 |<a href="https://msdn.microsoft.com/en-us/library/0yd65esw.aspx">try</a>
 |<a href="https://msdn.microsoft.com/en-us/library/58918ffs.aspx">typeof</a>
 |<a href="https://msdn.microsoft.com/en-us/library/x0sksh43.aspx">uint</a>
@@ -101,8 +104,6 @@ Identifier จะมีลักษณะที่เรียกว่า case 
 |<a href="https://msdn.microsoft.com/en-us/library/yah0tteb.aspx">void</a>
 |<a href="https://msdn.microsoft.com/en-us/library/x13ttww7.aspx">volatile</a>
 |<a href="https://msdn.microsoft.com/en-us/library/2aeyhxcd.aspx">while</a>
-|
-|
 |}
 ==Contextual keywords==
 Contextual keywords จัดเป็น identifiers แต่มีการใช้งานเหมือนคำสงวน เป็นคำที่ใช้ในตำแหน่งเดียวกับคำสงวนของภาษา มันไม่ใช่คำสงวนและไม่สามารถใช้เป็นชื่อหรือ identifier ได้ ดังตารางต่อไปนี้
