@@ -1,5 +1,5 @@
-=Arrays=
-==Single-Dimensional Arrays==
+=อาร์เรย์=
+==อาร์เรย์หนึ่งมิติ==
 
 <source lang="cs">
  int[] array = new int[5];
