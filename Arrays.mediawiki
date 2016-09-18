@@ -58,3 +58,6 @@ SomeType[] array4 = new SomeType[10];
 The result of this statement depends on whether SomeType is a value type or a reference type. If it is a value type, the statement creates an array of 10 elements, each of which has the type SomeType. If SomeType is a reference type, the statement creates an array of 10 elements, each of which is initialized to a null reference.
 
 For more information about value types and reference types, see Types (C# Reference).
+
+==References==
+https://msdn.microsoft.com/en-us/library/0a7fscd0(v=vs.140).aspx
