@@ -192,18 +192,5 @@ Statements .ในภาษา C# จะคล้ายกับในภาษ�
 }
 </source>
 
-
-##Preprocessor
-{| class="wikitable"
-|<a href="https://msdn.microsoft.com/en-us/library/4y6tbswk(v=vs.71).aspx">#if</a>
-|<a href="https://msdn.microsoft.com/en-us/library/87a56b46(v=vs.71).aspx">#else</a>
-|<a href="https://msdn.microsoft.com/en-us/library/88td0y52(v=vs.71).aspx">#elif</a>
-|<a href="https://msdn.microsoft.com/en-us/library/hyx43has(v=vs.71).aspx">#endif</a>
-|<a href="https://msdn.microsoft.com/en-us/library/yt3yck0x(v=vs.71).aspx">#define</a>
-|<a href="https://msdn.microsoft.com/en-us/library/wkxst87d(v=vs.71).aspx">#undef</a>
-|<a href="https://msdn.microsoft.com/en-us/library/963th5x3(v=vs.71).aspx">#warning</a>
-|<a href="https://msdn.microsoft.com/en-us/library/x5hedts0(v=vs.71).aspx">#error</a>
-|<a href="https://msdn.microsoft.com/en-us/library/34dk387t(v=vs.71).aspx">#line</a>
-|<a href="https://msdn.microsoft.com/en-us/library/9a1ybwek(v=vs.71).aspx">#region</a>
-|<a href="https://msdn.microsoft.com/en-us/library/67w7t67f(v=vs.71).aspx">#endregion</a>
-|}
+==Preprocessor==
+<ul type="disc"> <li><a href="https://msdn.microsoft.com/en-us/library/4y6tbswk(v=vs.71).aspx">#if</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/87a56b46(v=vs.71).aspx">#else</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/88td0y52(v=vs.71).aspx">#elif</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/hyx43has(v=vs.71).aspx">#endif</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/yt3yck0x(v=vs.71).aspx">#define</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/wkxst87d(v=vs.71).aspx">#undef</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/963th5x3(v=vs.71).aspx">#warning</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/x5hedts0(v=vs.71).aspx">#error</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/34dk387t(v=vs.71).aspx">#line</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/9a1ybwek(v=vs.71).aspx">#region</a></li> <li><a href="https://msdn.microsoft.com/en-us/library/67w7t67f(v=vs.71).aspx">#endregion</a></li> </ul>
