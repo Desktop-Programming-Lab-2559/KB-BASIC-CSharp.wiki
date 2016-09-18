@@ -17,79 +17,79 @@ Identifier จะมีลักษณะที่เรียกว่า case 
 
 {| class="wikitable"
 |-
-|abstract 
-|const 
-|extern 
-|int
-|out	
-|short	
-|typeof
+|<a href="https://msdn.microsoft.com/en-us/library/sf985hc5(v=vs.71).aspx">abstract</a>
+|const |https://msdn.microsoft.com/en-us/library/e6w8fe1b(v=vs.71).aspx
+|extern |https://msdn.microsoft.com/en-us/library/e59b22c5(v=vs.71).aspx
+|int |https://msdn.microsoft.com/en-us/library/5kzh1b5w(v=vs.71).aspx
+|out	|
+|short	|
+|typeof|
 |-
-|as	
-|continue	
-|false	
-|interface	
-|override	
-|sizeof	
-|uint
+|as	|
+|continue|	
+|false	|
+|interface|	
+|override	|
+|sizeof	|
+|uint|
 |-
-|base	
-|decimal	
-|finally	
-|internal	
-|params	
-|stackalloc	
-|ulong
+|base	|
+|decimal	|
+|finally	|
+|internal	|
+|params	|
+|stackalloc|	
+|ulong|
 |-
-|bool	
-|default	
-|fixed	
-|is	
-|private	
-|static	
-|unchecked
+|bool	|
+|default	|
+|fixed	|
+|is	|
+|private	|
+|static	|
+|unchecked|
 |-
-|break	
-|delegate	
-|float	
-|lock	
-|protected	
-|string	
-|unsafe
+|break	|
+|delegate|	
+|float	|
+|lock	|
+|protected	|
+|string	|
+|unsafe|
 |-
-|byte	
-|do	
-|for	
-|long	
-|public	
-|struct	
-|ushort
+|byte	|
+|do	|
+|for	|
+|long	|
+|public	|
+|struct	|
+|ushort|
 |-
-|case	
-|double	
-|foreach	
-|namespace	
-|readonly	
-|switch	
-|using
+|case	|
+|double	|
+|foreach	|
+|namespace	|
+|readonly	|
+|switch	|
+|using|
 |-
-|catch	
-|else	
-|goto	
-|new	
-|ref	
-|this	
-|virtual
+|catch	|
+|else	|
+|goto	|
+|new	|
+|ref	|
+|this	|
+|virtual|
 |-
-|char	
-|enum	
-|if	
-|null	
-|return	
-|throw	
-|void
+|char	|
+|enum	|
+|if	|
+|null	|
+|return	|
+|throw	|
+|void|
 |-
-|checked	
+|checked	|
 |event	
 |implicit	
 |object	
@@ -105,6 +105,10 @@ Identifier จะมีลักษณะที่เรียกว่า case 
 |try	
 |while 
 |}
+
+
+
+<tbody><tr valign="top"> <td width="25%"></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/8627sbea(v=vs.71).aspx">event</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/51y09td4(v=vs.71).aspx">new</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/ah19swz4(v=vs.71).aspx">struct</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/cscsdfbt(v=vs.71).aspx">as</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/xhbhezf4(v=vs.71).aspx">explicit</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/edakx9da(v=vs.71).aspx">null</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/06tc147t(v=vs.71).aspx">switch</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/hfw7t1ce(v=vs.71).aspx">base</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/e59b22c5(v=vs.71).aspx">extern</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/9kkx3h3c(v=vs.71).aspx">object</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/dk1507sz(v=vs.71).aspx">this</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/c8f5xwh7(v=vs.71).aspx">bool</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/67bxt5ee(v=vs.71).aspx">false</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/s53ehcz3(v=vs.71).aspx">operator</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/1ah5wsex(v=vs.71).aspx">throw</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/adbctzc4(v=vs.71).aspx">break</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/zwc8s4fz(v=vs.71).aspx">finally</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/t3c3bfhx(v=vs.71).aspx">out</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/eahhcxk2(v=vs.71).aspx">true</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/5bdb6693(v=vs.71).aspx">byte</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/f58wzh21(v=vs.71).aspx">fixed</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/ebca9ah3(v=vs.71).aspx">override</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/0yd65esw(v=vs.71).aspx">try</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/06tc147t(v=vs.71).aspx">case</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/b1e65aza(v=vs.71).aspx">float</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/w5zay9db(v=vs.71).aspx">params</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/58918ffs(v=vs.71).aspx">typeof</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/0yd65esw(v=vs.71).aspx">catch</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/ch45axte(v=vs.71).aspx">for</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/st6sy9xe(v=vs.71).aspx">private</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/x0sksh43(v=vs.71).aspx">uint</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/x9h8tsay(v=vs.71).aspx">char</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/ttw7t8t6(v=vs.71).aspx">foreach</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/bcd5672a(v=vs.71).aspx">protected</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/t98873t4(v=vs.71).aspx">ulong</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/74b4xzyw(v=vs.71).aspx">checked</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/13940fs2(v=vs.71).aspx">goto</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/yzh058ae(v=vs.71).aspx">public</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/a569z7k8(v=vs.71).aspx">unchecked</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/0b0thckt(v=vs.71).aspx">class</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/5011f09h(v=vs.71).aspx">if</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/acdd6hb7(v=vs.71).aspx">readonly</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/chfa2zb8(v=vs.71).aspx">unsafe</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/e6w8fe1b(v=vs.71).aspx">const</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/z5z9kes2(v=vs.71).aspx">implicit</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/14akc2c7(v=vs.71).aspx">ref</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/cbf1574z(v=vs.71).aspx">ushort</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/923ahwt1(v=vs.71).aspx">continue</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/ttw7t8t6(v=vs.71).aspx">in</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/1h3swy84(v=vs.71).aspx">return</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/zhdeatwt(v=vs.71).aspx">using</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/364x0z75(v=vs.71).aspx">decimal</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/5kzh1b5w(v=vs.71).aspx">int</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/d86he86x(v=vs.71).aspx">sbyte</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/9fkccyh4(v=vs.71).aspx">virtual</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/06tc147t(v=vs.71).aspx">default</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/87d83y5b(v=vs.71).aspx">interface</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/88c54tsw(v=vs.71).aspx">sealed</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/x13ttww7(v=vs.71).aspx">volatile</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/900fyy8e(v=vs.71).aspx">delegate</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/7c5ka91b(v=vs.71).aspx">internal</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/ybs77ex4(v=vs.71).aspx">short</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/yah0tteb(v=vs.71).aspx">void</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/370s1zax(v=vs.71).aspx">do</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/scekt9xw(v=vs.71).aspx">is</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/eahchzkf(v=vs.71).aspx">sizeof</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/2aeyhxcd(v=vs.71).aspx">while</a></td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/678hzkk9(v=vs.71).aspx">double</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/c5kehkcz(v=vs.71).aspx">lock</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/cx9s2sy4(v=vs.71).aspx">stackalloc</a></td> <td width="25%">&nbsp;</td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/5011f09h(v=vs.71).aspx">else</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/ctetwysk(v=vs.71).aspx">long</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/98f28cdx(v=vs.71).aspx">static</a></td> <td width="25%">&nbsp;</td> </tr> <tr valign="top"> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/sbbt4032(v=vs.71).aspx">enum</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/z2kcy19k(v=vs.71).aspx">namespace</a></td> <td width="25%"><a href="https://msdn.microsoft.com/en-us/library/362314fe(v=vs.71).aspx">string</a></td> <td width="25%">&nbsp;</td> </tr> </tbody>
 
 ==Contextual keywords==
 Contextual keywords จัดเป็น identifiers แต่มีการใช้งานเหมือนคำสงวน เป็นคำที่ใช้ในตำแหน่งเดียวกับคำสงวนของภาษา มันไม่ใช่คำสงวนและไม่สามารถใช้เป็นชื่อหรือ identifier ได้ ดังตารางต่อไปนี้
