@@ -2,7 +2,7 @@
 # พื้นฐานภาษา C#
 
 ## 1.	ส่วนประกอบของภาษา	
-* Identifiers
+* [Identifiers](https://github.com/Desktop-Programming-Lab-2559/KB-BASIC-CSharp/wiki/C-Sharp-Language#identifiers)
 * คำสงวน (Keywords)	
 * Contextual keywords	
 * อักษรว่าง Whitespac
