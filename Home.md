@@ -46,6 +46,6 @@
 * [Operator Precedence](https://github.com/Desktop-Programming-Lab-2559/KB-BASIC-CSharp/wiki/Operators#operator-precedence)
 * [The ternary operator](https://github.com/Desktop-Programming-Lab-2559/KB-BASIC-CSharp/wiki/Operators#the-ternary-operator)
 
-## 5.	อื่นๆ / Advanced features
+## [5. อื่นๆ / Advanced features](https://github.com/Desktop-Programming-Lab-2559/KB-BASIC-CSharp/wiki/C%23-Language-Features#c-language-features)
 
 
